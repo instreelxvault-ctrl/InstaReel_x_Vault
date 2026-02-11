@@ -1,233 +1,250 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>InstaReel_x_Vault - 150K Viral Instagram Reels Bundle</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        body {
-            font-family: 'Poppins', sans-serif;
-            background-color: #000;
-            color: #fff;
-            line-height: 1.6;
-            overflow-x: hidden;
-        }
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 20px;
-        }
-        .hero {
-            background: linear-gradient(135deg, #000 0%, #111 100%);
-            padding: 60px 20px;
-            text-align: center;
-            border-bottom: 2px solid #ffd700;
-        }
-        .hero h1 {
-            font-size: 2.5rem;
-            font-weight: 700;
-            color: #ffd700;
-            margin-bottom: 20px;
-        }
-        .hero p {
-            font-size: 1.2rem;
-            color: #fff;
-        }
-        .section {
-            padding: 40px 20px;
-            margin: 20px 0;
-        }
-        .card {
-            background: #111;
-            border-radius: 15px;
-            padding: 30px;
-            margin: 20px 0;
-            box-shadow: 0 10px 30px rgba(255, 215, 0, 0.1);
-            border: 1px solid #ffd700;
-        }
-        .product-details h2 {
-            color: #ffd700;
-            font-size: 2rem;
-            margin-bottom: 20px;
-        }
-        .product-details ul {
-            list-style: none;
-            padding: 0;
-        }
-        .product-details li {
-            margin: 10px 0;
-            font-size: 1.1rem;
-        }
-        .price-section h2 {
-            color: #ffd700;
-            font-size: 2rem;
-            margin-bottom: 20px;
-        }
-        .price {
-            font-size: 2rem;
-            font-weight: 700;
-            color: #ffd700;
-            margin-bottom: 20px;
-        }
-        .upi-button {
-            background: #ffd700;
-            color: #000;
-            border: none;
-            padding: 15px 30px;
-            border-radius: 10px;
-            font-size: 1.2rem;
-            font-weight: 600;
-            cursor: pointer;
-            transition: all 0.3s ease;
-            margin: 10px 0;
-            display: inline-block;
-        }
-        .upi-button:hover {
-            background: #fff;
-            transform: scale(1.05);
-        }
-        .qr-placeholder {
-            width: 200px;
-            height: 200px;
-            background: #fff;
-            border-radius: 10px;
-            margin: 20px auto;
-            display: block;
-            text-align: center;
-            line-height: 200px;
-            color: #000;
-            font-weight: 600;
-        }
-        .whatsapp-button {
-            background: #25d366;
-            color: #fff;
-            border: none;
-            padding: 15px 30px;
-            border-radius: 10px;
-            font-size: 1.2rem;
-            font-weight: 600;
-            cursor: pointer;
-            transition: all 0.3s ease;
-            margin: 10px 0;
-            display: inline-block;
-        }
-        .whatsapp-button:hover {
-            background: #128c7e;
-            transform: scale(1.05);
-        }
-        .confirmation {
-            background: #ffd700;
-            color: #000;
-            padding: 20px;
-            border-radius: 10px;
-            font-weight: 600;
-            text-align: center;
-            margin: 20px 0;
-        }
-        .footer {
-            background: #111;
-            padding: 20px;
-            text-align: center;
-            border-top: 2px solid #ffd700;
-        }
-        .footer p {
-            font-size: 0.9rem;
-            color: #ccc;
-        }
-        .sticky-buy {
-            display: none;
-            position: fixed;
-            bottom: 20px;
-            left: 50%;
-            transform: translateX(-50%);
-            background: #ffd700;
-            color: #000;
-            padding: 15px 30px;
-            border-radius: 25px;
-            font-weight: 600;
-            cursor: pointer;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
-            z-index: 1000;
-        }
-        @media (max-width: 768px) {
-            .hero h1 {
-                font-size: 2rem;
-            }
-            .sticky-buy {
-                display: block;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>InstaReel_x_Vault</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI,sans-serif;}
+
+body{
+background:linear-gradient(-45deg,#000,#1a0000,#330000,#000);
+background-size:400% 400%;
+animation:bg 12s ease infinite;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+@keyframes bg{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.loader{
+position:fixed;
+width:100%;
+height:100%;
+background:black;
+display:flex;
+justify-content:center;
+align-items:center;
+z-index:9999;
+}
+
+.loader span{
+width:20px;
+height:20px;
+margin:5px;
+background:red;
+border-radius:50%;
+animation:bounce 0.6s infinite alternate;
+}
+
+.loader span:nth-child(2){animation-delay:0.2s;}
+.loader span:nth-child(3){animation-delay:0.4s;}
+
+@keyframes bounce{
+to{transform:translateY(-20px);}
+}
+
+.logo{width:150px;margin:10px auto;border-radius:155px;}
+
+.bundle-img{
+width:85%;
+max-width:350px;
+border-radius:20px;
+margin:25px 0;
+animation:float 4s ease-in-out infinite;
+box-shadow:0 0 40px rgba(255,0,0,0.6);
+}
+
+@keyframes float{
+0%{transform:translateY(0);}
+50%{transform:translateY(-15px);}
+100%{transform:translateY(0);}
+}
+
+.price{
+font-size:28px;
+font-weight:bold;
+color:#ff3c3c;
+margin:15px 0;
+}
+
+.button{
+display:block;
+width:90%;
+max-width:320px;
+margin:15px auto;
+padding:15px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+font-size:16px;
+transition:0.3s;
+}
+
+.pay-btn{
+background:linear-gradient(45deg,#ff0000,#ff5e00);
+color:white;
+box-shadow:0 0 20px rgba(255,0,0,0.8);
+}
+
+.pay-btn:hover{transform:scale(1.07);}
+
+.whatsapp-btn{
+background:#25D366;
+color:white;
+box-shadow:0 0 20px rgba(37,211,102,0.8);
+}
+
+.card{
+backdrop-filter:blur(10px);
+background:rgba(255,255,255,0.05);
+padding:20px;
+border-radius:20px;
+margin:30px auto;
+max-width:350px;
+}
+
+.qr-img{
+width:200px;
+margin:20px auto;
+border-radius:15px;
+background:white;
+padding:10px;
+}
+
+.timer{
+font-size:20px;
+color:#ff4747;
+margin-top:10px;
+}
+
+.testimonial{
+font-style:italic;
+margin:15px 0;
+color:#ccc;
+}
+
+footer{
+margin-top:40px;
+color:#aaa;
+font-size:14px;
+}
+</style>
 </head>
+
 <body>
-    <div class="hero">
-        <div class="container">
-            <h1>Unlock 150K Viral Instagram Reels Bundle 🔥🚀💎</h1>
-            <p>Premium growth tools for creators & pages 📈⚡</p>
-        </div>
-    </div>
 
-    <section class="section product-details">
-        <div class="container">
-            <div class="card">
-                <h2>Product Details</h2>
-                <ul>
-                    <li>🔥 150K+ High-Quality Viral Reels Templates</li>
-                    <li>🚀 Optimized for Maximum Engagement</li>
-                    <li>💎 Premium Edits & Effects</li>
-                    <li>📈 Proven Strategies for Growth</li>
-                    <li>⚡ Instant Download After Payment</li>
-                </ul>
-            </div>
-        </div>
-    </section>
+<div class="loader" id="loader">
+<span></span><span></span><span></span>
+</div>
 
-    <section class="section price-section">
-        <div class="container">
-            <div class="card">
-                <h2>Price & Payment</h2>
-                <p class="price">₹99</p>
-                <button class="upi-button" onclick="openUPI()">Pay via UPI</button>
-                <div class=<cr/div>
-            </div>
-        </div>
-    </section>
+<img src="logo.png" class="logo">
 
-    <section class="section whatsapp-section">
-        <div class="container">
-            <div class="card">
-                <h2>Send Payment Proof</h2>
-                <button class="whatsapp-button" onclick="openWhatsApp()">Send Screenshot & UTR ID on WhatsApp</button>
-            </div>
-        </div>
-    </section>
+<h1>150K Trending Reels Bundle 🚀</h1>
+<p>Grow Fast. Go Viral. Monetize Smart.</p>
 
-    <div class="confirmation">
-        After payment, send screenshot & UPI reference ID on WhatsApp to get instant access.
-    </div>
+<img src="bundle.png" class="bundle-img">
 
-    <footer class="footer">
-        <div class="container">
-            <p>Trusted by 10K+ Creators. Instant Delivery Guaranteed. 💎</p>
-        </div>
-    </footer>
+<div class="price">₹99 Only</div>
 
-    <button class="sticky-buy" onclick="openUPI()">Buy Now 🔥</button>
+<div class="timer">
+Offer Ends In: <span id="countdown">05:00</span>
+</div>
 
-    <script>
-        function openUPI() {
-            const upiUrl = 'upi://pay?pa=b.sudeep@superyes&pn=InstaReel_x_Vault&am=99&cu=INR';
-            window.location.href = upiUrl;
-        }
-        function openWhatsApp() {
-            window.location.href = 'https://chat.whatsapp.com/BACxyMfhfxJ5PRpPdL2WWw';
-        }
-    </script>
+<a class="button pay-btn"
+onclick="redirectPay()">
+💳 Pay ₹99 Now via UPI
+</a>
+
+<div class="card">
+<h2>What You Get 💎</h2>
+<p>
+✔ 150,000+ Viral Reels<br><br>
+✔ HD Quality Content<br><br>
+✔ All Niches Included<br><br>
+✔ Ready To Upload<br><br>
+✔ Lifetime Access
+</p>
+</div>
+
+<div class="card">
+<h2>Scan & Pay 🔥</h2>
+<img src="qr.png" class="qr-img">
+<p>UPI ID: <b>b.sudeep@superyes</b></p>
+<p>Account name: <b>B sudeep</b></p>
+</div>
+
+<div class="card">
+<h2>Customer Reviews ⭐</h2>
+<p class="testimonial">"Got 10K followers in 2 weeks! 🔥"</p>
+<p class="testimonial">"Best ₹99 investment ever 💯"</p>
+<p class="testimonial">"Content quality is insane 🚀"</p>
+</div>
+
+<div class="card">
+<h2>After Payment 📩</h2>
+<p>
+1️⃣ Pay ₹99<br><br>
+2️⃣ Take Screenshot<br><br>
+3️⃣ Send Proof on WhatsApp
+</p>
+
+<a class="button whatsapp-btn"
+href="https://chat.whatsapp.com/BACxyMfhfxJ5PRpPdL2WWw" target="_blank">
+Send Payment Proof
+</a>
+</div>
+
+<footer>
+© 2026 InstaReel_x_Vault <br><br>
+Secure Payment • Instant Delivery • 100% Digital
+</footer>
+
+<script>
+
+// Loader
+window.onload=function(){
+document.getElementById("loader").style.display="none";
+}
+
+// Redirect to UPI
+function redirectPay(){
+window.location.href="upi://pay?pa=b.sudeep@superyes&pn=InstaReel_x_Vault&am=99&cu=INR";
+}
+
+// Countdown Timer
+let time=300;
+let countdown=document.getElementById("countdown");
+
+setInterval(function(){
+let minutes=Math.floor(time/60);
+let seconds=time%60;
+countdown.innerHTML=
+(minutes<10?"0":"")+minutes+":"+
+(seconds<10?"0":"")+seconds;
+if(time>0){time--;}
+},1000);
+
+</script>
+
 </body>
-</html>.sudeep
+</html> 
+.
+.
+.
+.
+
+
+
+
+⛩️|₦iͥnjͣaͫᴳᵒᵈ🅢🅤🅓🅔🅔🅟
+.
+.
+.
+.
